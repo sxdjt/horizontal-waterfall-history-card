@@ -210,8 +210,8 @@ The time range is split into `intervals` equal buckets; when a bucket holds seve
 | Value  | Behavior                                         | Use case                                              |
 |--------|--------------------------------------------------|-------------------------------------------------------|
 | `last` | Last recorded state in the bucket (default)      | General use; shows where the entity ended up          |
-| `min`  | Lowest value recorded in the bucket              | Detecting brief dips (e.g., latency spike to 0)       |
 | `max`  | Highest value recorded in the bucket             | Detecting brief activations (e.g., door briefly opened) |
+| `min`  | Lowest value recorded in the bucket              | Detecting brief dips (e.g., latency spike to 0)       |
 
 Binary sensors count on as 1 and off as 0, so `max` shows a bucket as on if the entity was on at any point in it:
 
