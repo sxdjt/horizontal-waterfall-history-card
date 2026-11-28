@@ -6,7 +6,7 @@
   "main": "dist/horizontal-waterfall-history-card.js",
   "scripts": {
     "prebuild": "node scripts/audit-gate.js",
-    "build": "rollup -c && cp dist/horizontal-waterfall-history-card.js horizontal-waterfall-history-card.js",
+    "build": "rollup -c && sed '/^\\/\\/# sourceMappingURL=/d' dist/horizontal-waterfall-history-card.js > horizontal-waterfall-history-card.js",
     "watch": "rollup -c --watch",
     "lint": "eslint src",
     "pretest": "rollup -c",

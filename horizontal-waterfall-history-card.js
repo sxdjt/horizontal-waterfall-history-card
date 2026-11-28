@@ -2589,4 +2589,3 @@ var editor = /*#__PURE__*/Object.freeze({
 });
 
 export { WaterfallHistoryCard };
-//# sourceMappingURL=horizontal-waterfall-history-card.js.map
