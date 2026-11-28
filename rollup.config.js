@@ -16,7 +16,7 @@ export default {
     format: 'es',
     sourcemap: true,
     inlineDynamicImports: true,
-    banner: `/* Waterfall History Card v${packageVersion} */`,
+    banner: `/* Waterfall History Card ${packageVersion} */`,
     // Defines the CARD_VERSION referenced by the console banner in the card
     // source, which is declared but never assigned there.
     intro: `const CARD_VERSION = ${JSON.stringify(packageVersion)};`,

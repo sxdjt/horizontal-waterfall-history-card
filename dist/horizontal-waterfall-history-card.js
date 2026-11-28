@@ -1,4 +1,4 @@
-/* Waterfall History Card v2026.11.26-beta.1 */
+/* Waterfall History Card 2026.11.26-beta.1 */
 const CARD_VERSION = "2026.11.26-beta.1";
 
 /******************************************************************************
