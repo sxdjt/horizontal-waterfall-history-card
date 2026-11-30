@@ -27,7 +27,7 @@ Every function and every branch in `src/waterfall-history-card.ts` and `src/edit
 
 | File | Covers |
 |------|--------|
-| `card-config.test.mjs` | `setConfig` defaults and normalization, host classes and CSS variables, `getStubConfig`, `getConfigElement`, sizing, element and card picker registration |
+| `card-config.test.mjs` | `setConfig` defaults and normalization, host classes and CSS variables, `getStubConfig`, `getConfigElement`, sizing (including filling and clipping at set rows), element and card picker registration |
 | `card-parsing.test.mjs` | `parseState`, attribute tracking, cache keys, index vs reading mode, `state_colors` lookup, `isNumericReading`, `getMinMax`, translations |
 | `card-colors.test.mjs` | `getColorForValue` (special states, `state_colors`, thresholds, binary, gradient), binary color precedence, `interpolateColor`, `hexToRgb`, `getUnit`, `displayState` |
 | `card-history.test.mjs` | `processHistoryData` (bucketing, fill, `interval_value`, attribute mode), `updateCard` (API URLs, caching, refresh interval, backfill, errors, pruning), refresh checks, `shouldUpdate`, `updated`, card-mod, column width sync |

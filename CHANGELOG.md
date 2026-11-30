@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- With rows set in a sections view's Layout tab (`grid_options.rows`) and more entities than fit those rows, the extra entity rows drew below the card's border and over the card below (at 2 rows, the third entity row). The card now fills its rows and cuts off what does not fit at its edge; give it more rows to see every entity. Without set rows the card is as tall as its entities, as before.
+
 ## [2026.11.28] - 2026-11-28
 
 Stable release of the 2026.11.26-beta.1 pre-release (details in its entry below). The README option tables now list required options first, then the rest A-Z.

@@ -72,7 +72,7 @@ The card has a visual editor (dashboard -> Edit card). A few options are YAML-on
 | `default_value`  | `number`  | -           | Value for segments with no data: the time before the entity's first recorded state, or an entity with no history and no current value. Unset, those segments are empty. Segments after a state change always show that state. |
 | `digits`         | `number`  | `1`         | Number of decimal places for numeric values.                                |
 | `gradient`       | `boolean` | `false`     | Use gradient interpolation between thresholds.                              |
-| `height`         | `number`  | `60`        | Height in pixels of each entity's waterfall chart.                          |
+| `height`         | `number`  | `60`        | Height in pixels of each entity's waterfall chart. In a sections view with rows set in the card's Layout tab, the card fills those rows; entities that do not fit are cut off at the card's edge |
 | `hours`          | `number`  | `24`        | Time range in hours to show history.                                        |
 | `icon`           | `string`  | entity/domain default | Override the icon shown next to entity names (e.g. `mdi:power-cycle`). Falls back to the entity's own icon, then a domain default. Can be overridden per entity. |
 | `inline_layout`  | `boolean` | `false`     | Display name, graph, and value on a single line. Time labels are hidden in this layout. |

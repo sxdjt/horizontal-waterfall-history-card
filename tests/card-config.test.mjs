@@ -195,4 +195,14 @@ describe('sizing', () => {
   test('getGridOptions sizes the card to its content (rows: auto)', () => {
     assert.deepEqual(makeCard().getGridOptions(), { rows: 'auto', columns: 12, min_columns: 6 });
   });
+
+  // Guide D7 rows sweep (2026-11-30): rows set in the Layout tab override 'auto' and fix the
+  // slot height. The card fills it; entities that need more room than that are cut off at
+  // the card's edge, where at 2 rows the third entity row drew below the border
+  test('the card fills its slot and clips at its edge instead of spilling', () => {
+    const host = makeCard().constructor.styles.cssText.replace(/\s+/g, ' ').match(/:host \{([^}]*)\}/)[1];
+    assert.match(host, /height: 100%;/);
+    assert.match(host, /box-sizing: border-box;/);
+    assert.match(host, /overflow: hidden;/);
+  });
 });
